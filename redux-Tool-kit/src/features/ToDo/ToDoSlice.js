@@ -15,7 +15,6 @@ export const todoSlice = createSlice({
                 id:nanoid(),
                 text:action.payload
             }
-
             state.todos.push(todo) //todos because we careted todos in the initial state
         },
 
