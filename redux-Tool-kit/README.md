@@ -1,0 +1,1 @@
+first craete a store //after installing redux /toolkit and react -redux
